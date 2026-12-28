@@ -1,6 +1,6 @@
 {
   "name": "@builds-stream/agentready",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build-time SEO, GEO and agent readiness for any website. No runtime dependencies.",
   "type": "module",
   "main": "src/index.js",
