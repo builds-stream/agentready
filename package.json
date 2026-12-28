@@ -1,0 +1,59 @@
+{
+  "name": "@builds-stream/agentready",
+  "version": "0.1.0",
+  "description": "Build-time SEO, GEO and agent readiness for any website. No runtime dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./vite": "./src/vite.js",
+    "./rollup": "./src/rollup.js",
+    "./webpack": "./src/webpack.js"
+  },
+  "bin": {
+    "agentready": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node -e \"require('fs').cpSync('demo','demo-dist',{recursive:true})\" && node bin/cli.js build demo-dist --config=demo/agentready.config.js && npx --yes serve@14.2.4 demo-dist",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "acorn": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "seo",
+    "geo",
+    "llms-txt",
+    "sitemap",
+    "security-txt",
+    "ai-agents",
+    "webmcp",
+    "vite-plugin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/builds-stream/agentready.git"
+  },
+  "homepage": "https://code.builds.stream/agentready",
+  "bugs": {
+    "url": "https://github.com/builds-stream/agentready/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
